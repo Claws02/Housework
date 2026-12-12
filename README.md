@@ -6,6 +6,8 @@ A browser-based 2D/3D home designer (Three.js, no build step). It comes with two
 - **191 Webster St, Marshfield MA**: basement, 1st and 2nd floors, attached garage, decks and
   yard, laid out from the listing floor plan and furnished to match the listing photos. It's the real-world reference.
 
+Where things stand and what's next: [`docs/STATUS.md`](docs/STATUS.md). What was done: [`docs/LOG.md`](docs/LOG.md).
+
 Serve the folder with any static server (`python3 -m http.server`) and open `index.html`.
 Add `?view=3d` to the URL to open straight into 3D, and `?house=dream` or `?house=191` to open that house.
 
