@@ -50,7 +50,7 @@ Ordered roughly by how much they hurt the realism of a listing tour.
 
 ## Waiting on Caleb
 
-- Switch the GitHub default branch to `main` once this PR merges, and point GitHub Pages at `main` if it deploys from a branch.
+- Switch the GitHub default branch to `main` once this PR merges. GitHub Pages deploys from the `gh-pages` branch, so the site is unaffected.
 - Whether `polyhaven.com` can be allowed in the environment's network settings (real photo textures).
 
 ## Known issues
